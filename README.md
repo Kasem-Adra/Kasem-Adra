@@ -1,134 +1,81 @@
 # Kasem Adra | قاسم عدرا
 
-**Independent AI Researcher · Digital Systems Professional · Author**
+**Independent AI Researcher · Technology Professional · Author**
 
-*Technology. Knowledge. Future.*
+Researching reliable AI agents, local language models, and methods for verifying task execution.
 
-[Official website & research archive](https://kasemadra.com/en/) · [ORCID](https://orcid.org/0009-0004-7615-4978) · [LinkedIn](https://linkedin.com/in/kasem-adra) · [Personal GitHub](https://github.com/Kasem-Adra) · [Facebook](https://www.facebook.com/Qassem) · [Instagram](https://www.instagram.com/qassemadra/) · [X](https://x.com/QassemAdra) · [Threads](https://www.threads.com/@qassemadra) · [QassemAi projects](https://github.com/QassemAi)
+[Personal website & research archive](https://kasemadra.com/) · [ORCID](https://orcid.org/0009-0004-7615-4978) · [LinkedIn](https://www.linkedin.com/in/kasem-adra/) · [Research on Zenodo](https://zenodo.org/search?q=Kasem%20Adra)
 
 ## About
 
-I am a technology professional, independent researcher, and author based in France, currently pursuing studies in Computer Science and Artificial Intelligence.
+I am an independent AI researcher and technology professional based in France, originally from Baniyas, Syria.
 
-My work and interests lie at the intersection of artificial intelligence, computer science, digital resilience, and knowledge engineering.
+My work focuses on the reliability of AI agents and local language models: how systems select and use tools, verify the results of their actions, detect failures, and recover safely. I also work on local AI applications, data analysis, and technical documentation.
 
-I am particularly interested in building intelligent systems that are reliable, resource-efficient, privacy-conscious, and accessible beyond large-scale computing infrastructures.
+This profile presents my independent research and personal technical work.
 
 ## Research Interests
 
-- Artificial Intelligence and Large Language Models
-- Adaptive Cognitive Orchestration
-- Local and Resource-Efficient AI
-- Agentic Systems and Tool-Use Reliability
-- Knowledge Engineering and Digital Memory
-- Cybersecurity and Digital Sovereignty
-- Human–AI Interaction
+- Reliability and evaluation of AI agents
+- Local and resource-efficient language models
+- Tool use, execution verification, and error recovery
+- Adaptive Cognitive Orchestration (ACO-LLM)
+- Multilingual AI, including Arabic language applications
+- Data science and applied machine learning
 
 ## Research & Publications
 
 ### Adaptive Cognitive Orchestration for Resource-Constrained Local Language Models (ACO-LLM)
 
-*A Contract-Driven Research Protocol with Formal Guarantees and Reference Implementation.*
+**Research protocol · Version 1.7 · 24 November 2026**
 
-ACO-LLM investigates adaptive orchestration strategies for improving the reliability and resource efficiency of local language models through structured task contracts and evidence-based validation.
+The protocol describes a contract-driven approach to orchestrating local language models, with structured task specifications and evidence-based verification.
 
-| Publication details | Information |
-|---|---|
-| Author | Kasem Adra |
-| Publication date | November 24, 2026 |
-| Version | 1.7 |
-| Type | Research Protocol |
-| Repository | Zenodo |
-| License | CC BY 4.0 |
-| DOI | 10.5281/zenodo.24488951 |
-
-[Read the research protocol](https://doi.org/10.5281/zenodo.24488951)
+- DOI: [10.5281/zenodo.24488951](https://doi.org/10.5281/zenodo.24488951)
+- Record type: Research protocol
+- Licence: CC BY 4.0
 
 ### Adaptive Cognitive Orchestration for Local Language Models: A Held-Out Evaluation of Structural Verification and Repair
 
-*ACO-LLM evaluation results · Public preprint · Not peer reviewed.*
+**Evaluation preprint · 26 November 2026 · Not peer reviewed**
 
-The separate held-out evaluation compares six arms across 8,064 episodes and 96 base tasks using one local Gemma configuration and simulated tools. Its primary equal-task-weighted estimate for arm D versus arm B is **+20.83 percentage points** (95% stratified cluster-bootstrap interval: 18.23–23.44).
+The separate evaluation reports six experimental arms across 96 held-out base tasks and 8,064 episodes, using one local Gemma configuration and simulated tools. The primary equal-task-weighted estimate for arm D versus arm B is **+20.83 percentage points** (95% stratified cluster-bootstrap interval: 18.23–23.44).
 
-| Publication details | Information |
-|---|---|
-| Author | Kasem Adra |
-| Publication date | November 26, 2026 |
-| Type | Evaluation preprint |
-| Repository | Zenodo |
-| Review status | Not peer reviewed |
-| DOI | 10.5281/zenodo.24549236 |
+- DOI: [10.5281/zenodo.24549236](https://doi.org/10.5281/zenodo.24549236)
+- Record type: Evaluation preprint
+- Review status: Not peer reviewed
 
-[Read the evaluation preprint](https://doi.org/10.5281/zenodo.24549236)
-
-The protocol and evaluation are separate research records: one specifies the methodology, and the other reports the held-out results.
-
-## Technical Domains
-
-| Domain | Areas of interest |
-|---|---|
-| Artificial Intelligence | LLMs, AI agents, orchestration, evaluation |
-| Data Science | Python, SQL, machine learning, analytics |
-| Software Engineering | Software architecture, automation, development |
-| Infrastructure | Linux, Docker, Kubernetes, cloud computing |
-| Cybersecurity | DevSecOps, privacy, digital resilience |
-| Project Management | Agile methodologies, digital transformation |
+The protocol and evaluation are separate research records: the protocol specifies the method, while the preprint reports the evaluation results.
 
 ## Selected Projects
 
-### Data Science & Machine Learning
+- [ACO-LLM](https://github.com/Kasem-Adra/aco-llm) — research protocol and implementation for local language-model orchestration.
+- [SpaceX Falcon 9 Landing Prediction](https://github.com/Kasem-Adra/SpaceX-Falcon9-Landing-Prediction) — applied machine-learning project.
+- [Extracting and Visualizing Stock Data](https://github.com/Kasem-Adra/Extracting-Visualizing-Stock-Data) — data extraction and visualization project.
 
-- [SpaceX Falcon 9 Landing Prediction](https://github.com/Kasem-Adra/SpaceX-Falcon9-Landing-Prediction)
-- [Extracting and Visualizing Stock Data](https://github.com/Kasem-Adra/Extracting-Visualizing-Stock-Data)
+## Education
 
-### Infrastructure & Engineering
+- **BSc in Computer Science and Artificial Intelligence.**
+- **MBA and Master in Digital Marketing and Analytics** — European Business School of Barcelona.
 
-- [QassemRPM](https://github.com/QassemAi/QassemRPM)
-- [Qassem Kubernetes PlatformOps](https://github.com/QassemAi/Qassem-Kubernetes-PlatformOps)
-- [Qassem DevSecOps Lab](https://github.com/QassemAi/Qassem-DevSecOps-Lab)
-- [Qassem DRBD Tools](https://github.com/QassemAi/Qassem-Drbdtools)
-- [Qassem MyBuilddEnv](https://github.com/QassemAi/Qassem-MyBuilddEnv)
-- [Qassem Sales Analytics](https://github.com/QassemAi/Qassem-Sales-Analytics)
+## Current Focus
 
-## Education & Continuous Learning
-
-Currently studying Computer Science and Artificial Intelligence at the European Higher Education Institute (EHEI).
-
-My continuous learning interests include artificial intelligence, data science, cybersecurity, cloud infrastructure, and technology management.
-
-## QassemAi
-
-[QassemAi](https://github.com/QassemAi) is the GitHub organization dedicated to technical experimentation, infrastructure engineering, artificial intelligence, and software projects.
+- Developing and evaluating methods for reliable local AI agents.
+- Advancing the ACO-LLM research programme.
+- Exploring verification, recovery, and resource efficiency in local AI systems.
+- Publishing reproducible research records and documenting technical work.
 
 ## Beyond Technology
 
-My background also encompasses media, historical documentation, humanitarian work, and writing.
+My interests also include historical documentation, writing, and Arabic calligraphy.
 
-I believe technology is not an isolated discipline, but a means of preserving knowledge, solving problems, and expanding human possibilities.
+## Contact & Research Profiles
 
-## Now
-
-- Pursuing academic studies in Computer Science and Artificial Intelligence.
-- Advancing the ACO-LLM research programme.
-- Exploring reliable and resource-efficient local AI architectures.
-- Developing and documenting technical projects.
-- Maintaining the official multilingual profile and research archive at [kasemadra.com](https://kasemadra.com/en/); [qassem.net](https://qassem.net/) is a related personal domain.
-
-## Connect
-
-- **Official website:** https://kasemadra.com
-- **Related personal domain:** https://qassem.net
-- **Email:** info@qassem.net
-- **ORCID:** https://orcid.org/0009-0004-7615-4978
-- **LinkedIn:** https://linkedin.com/in/kasem-adra
-- **Facebook:** https://www.facebook.com/Qassem
-- **Instagram:** https://www.instagram.com/qassemadra/
-- **X:** https://x.com/QassemAdra
-- **Threads:** https://www.threads.com/@qassemadra
-- **Research protocol:** https://doi.org/10.5281/zenodo.24488951
-- **Evaluation preprint:** https://doi.org/10.5281/zenodo.24549236
-- **QassemAi organization:** https://github.com/QassemAi
+- Website: [kasemadra.com](https://kasemadra.com/)
+- ORCID: [0009-0004-7615-4978](https://orcid.org/0009-0004-7615-4978)
+- LinkedIn: [Kasem Adra](https://www.linkedin.com/in/kasem-adra/)
+- Zenodo: [Research records](https://zenodo.org/search?q=Kasem%20Adra)
 
 ---
 
-*The future is built through knowledge, curiosity, and continuous learning.*
+*Research, engineering, and evidence-led development.*
