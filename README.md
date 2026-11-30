@@ -49,7 +49,7 @@ The protocol and evaluation are separate research records: the protocol specifie
 
 ## Selected Projects
 
-- [ACO-LLM](https://github.com/Kasem-Adra/aco-llm) — research protocol and implementation for local language-model orchestration.
+- [ACO-LLM research protocol](https://doi.org/10.5281/zenodo.24488951) — research on contract-driven orchestration and verification for local language models.
 - [SpaceX Falcon 9 Landing Prediction](https://github.com/Kasem-Adra/SpaceX-Falcon9-Landing-Prediction) — applied machine-learning project.
 - [Extracting and Visualizing Stock Data](https://github.com/Kasem-Adra/Extracting-Visualizing-Stock-Data) — data extraction and visualization project.
 
